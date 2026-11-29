@@ -38,11 +38,19 @@ export default function CVPage() {
   return (
     <main className={styles.canvas} aria-label="Thein Marma curriculum vitae">
       <article className={styles.sheet} aria-label="Curriculum vitae">
+        <div className={styles.identity}>
+          <div className={styles.monogram} aria-hidden="true">
+            <span>t</span>
+            <span>m</span>
+          </div>
+          <div>
+            <h1 className={styles.name}>Thein Marma</h1>
+            <p>WordPress Developer &amp; SaaS Builder</p>
+          </div>
+        </div>
         <section className={styles.row} aria-labelledby="cv-about">
           <h2 id="cv-about">About me</h2>
           <address className={styles.contact}>
-            <h1 className={styles.name}>Thein Marma</h1>
-            <p>WordPress Developer &amp; SaaS Builder</p>
             <span>Bangladesh</span>
             <span>Working worldwide</span>
             <a href={`mailto:${contact.email}`}>{contact.email}</a>

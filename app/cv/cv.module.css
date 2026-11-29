@@ -25,6 +25,11 @@
   font-size: 20px;
   font-weight: 400;
 }
+.monogram {
+  display: flex;
+  gap: 5px;
+  padding-top: 3px;
+}
 .monogram span {
   display: grid;
   place-items: center;
@@ -202,5 +207,13 @@
   }
   .canvas a {
     text-decoration: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .identity {
+    grid-template-columns: 78px 1fr;
+    gap: 16px;
+    margin-bottom: 42px;
   }
 }
