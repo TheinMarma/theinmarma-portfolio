@@ -1,5 +1,5 @@
 .canvas {
-  background: #161a1b;
+  background: #fff;
   min-height: 100vh;
   padding: 64px 24px;
   color: #222;
@@ -9,13 +9,9 @@
 }
 .sheet {
   width: min(100%, 1000px);
-  margin: 0 auto 40px;
-  padding: 70px 64px 76px;
+  margin: 0 auto;
+  padding: 0 40px;
   background: #fff;
-  box-shadow: 0 8px 40px #0002;
-}
-.sheet:last-child {
-  margin-bottom: 0;
 }
 .identity {
   display: grid;
@@ -28,11 +24,6 @@
 .name {
   font-size: 20px;
   font-weight: 400;
-}
-.monogram {
-  display: flex;
-  gap: 5px;
-  padding-top: 3px;
 }
 .monogram span {
   display: grid;
@@ -129,11 +120,6 @@
   .sheet {
     padding: 38px 24px;
   }
-  .identity {
-    grid-template-columns: 78px 1fr;
-    gap: 16px;
-    margin-bottom: 42px;
-  }
   .name {
     font-size: 19px;
   }
@@ -182,10 +168,6 @@
     padding: 5mm 0;
     margin: 0;
     box-shadow: none;
-    break-after: page;
-  }
-  .sheet:last-child {
-    break-after: auto;
   }
   .identity {
     margin-bottom: 10mm;
@@ -220,8 +202,5 @@
   }
   .canvas a {
     text-decoration: none;
-  }
-  .monogram span {
-    print-color-adjust: exact;
   }
 }

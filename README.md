@@ -46,4 +46,4 @@ Get in Touch opens an email to hello@theinmarma.dev. The Contact section also in
 
 ## Online CV
 
-`/cv/` is a standalone CV without the portfolio navigation or footer. The content and styling live in `app/cv/page.tsx` and `app/cv/cv.module.css`; shared experience, projects, skills, and contact details come from `data/portfolio.ts`. The portfolio shell lives in `app/(portfolio)/layout.tsx`. The CV includes responsive and A4 print styles. Use the browser’s Print command to save a PDF, disabling browser-added headers and footers.
+`/cv/` is a standalone CV without the portfolio navigation or footer. The content and styling live in `app/cv/page.tsx` and `app/cv/cv.module.css`; shared experience, projects, skills, and contact details come from `data/portfolio.ts`. The portfolio shell lives in `app/(portfolio)/layout.tsx`. The CV is one continuous white page with no header, footer, or separate paper sheets. It includes responsive and A4 print styles. Use the browser’s Print command to save a PDF, disabling browser-added headers and footers.

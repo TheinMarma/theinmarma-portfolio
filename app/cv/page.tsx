@@ -17,25 +17,6 @@ export const metadata: Metadata = {
     "Thein Marma’s curriculum vitae: WordPress development experience, SaaS products, selected client projects, and technical skills.",
 };
 
-function Identity({ continuation = false }: { continuation?: boolean }) {
-  return (
-    <div className={styles.identity}>
-      <div className={styles.monogram} aria-hidden="true">
-        <span>t</span>
-        <span>m</span>
-      </div>
-      <div>
-        {continuation ? (
-          <p className={styles.name}>Thein Marma</p>
-        ) : (
-          <h1 className={styles.name}>Thein Marma</h1>
-        )}
-        <p>WordPress Developer &amp; SaaS Builder</p>
-      </div>
-    </div>
-  );
-}
-
 const responsibilities = [
   [
     "Develop and customize WordPress websites on a project basis for agency clients.",
@@ -56,14 +37,12 @@ const responsibilities = [
 export default function CVPage() {
   return (
     <main className={styles.canvas} aria-label="Thein Marma curriculum vitae">
-      <article
-        className={styles.sheet}
-        aria-label="CV — profile and experience"
-      >
-        <Identity />
+      <article className={styles.sheet} aria-label="Curriculum vitae">
         <section className={styles.row} aria-labelledby="cv-about">
           <h2 id="cv-about">About me</h2>
           <address className={styles.contact}>
+            <h1 className={styles.name}>Thein Marma</h1>
+            <p>WordPress Developer &amp; SaaS Builder</p>
             <span>Bangladesh</span>
             <span>Working worldwide</span>
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
@@ -141,9 +120,6 @@ export default function CVPage() {
             </div>
           ))}
         </section>
-      </article>
-      <article className={styles.sheet} aria-label="CV — projects and skills">
-        <Identity continuation />
         <section className={styles.section} aria-labelledby="cv-projects">
           {work.map((project, i) => (
             <div className={styles.row} key={project.title}>
