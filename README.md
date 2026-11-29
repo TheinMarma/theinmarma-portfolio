@@ -32,7 +32,7 @@ The existing Sites deployment uses `.openai/hosting.json`; preserve its project 
 ## Editing
 
 - `data/portfolio.ts` — profile, about copy, products, selected work, experience, technologies, social links, and contact details.
-- `app/page.tsx` — portfolio sections and contact layout.
+- `app/(portfolio)/page.tsx` — portfolio sections and contact layout.
 - `components/` — shared navigation, profile, cards, and social links.
 - `app/layout.tsx` — metadata and footer.
 - `app/globals.css` — Tailwind theme and global styles.
@@ -43,3 +43,7 @@ The existing Sites deployment uses `.openai/hosting.json`; preserve its project 
 
 Get in Touch opens an email to hello@theinmarma.dev. The Contact section also includes the alternate email and Upwork profile.
 # Thein-Marma
+
+## Online CV
+
+`/cv/` is a standalone CV without the portfolio navigation or footer. The content and styling live in `app/cv/page.tsx` and `app/cv/cv.module.css`; shared experience, projects, skills, and contact details come from `data/portfolio.ts`. The portfolio shell lives in `app/(portfolio)/layout.tsx`. The CV includes responsive and A4 print styles. Use the browser’s Print command to save a PDF, disabling browser-added headers and footers.

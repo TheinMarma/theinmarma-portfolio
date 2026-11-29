@@ -1,8 +1,6 @@
-import { DynamicYear } from "@/components/dynamic-year";
 import localFont from "next/font/local";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Navigation } from "@/components/navigation";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
@@ -52,24 +50,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full">
-        <div className="site-shell">
-          <a href="#main-content" className="skip-link">
-            Skip to content
-          </a>
-          <Navigation />
-          <main id="main-content" className="flex-1">
-            {children}
-          </main>
-          <footer className="site-footer">
-            <span>
-              © <DynamicYear initialYear={new Date().getFullYear()} /> Thein
-              Marma. Built with care.
-            </span>
-            <a href="#main-content">
-              Back to top <span aria-hidden="true">↑</span>
-            </a>
-          </footer>
-        </div>
+        {children}
         <Analytics />
       </body>
     </html>
