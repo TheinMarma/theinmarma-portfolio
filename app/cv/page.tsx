@@ -156,7 +156,7 @@ export default function CVPage() {
           <div className={styles.education}>
             <div className={styles.copy}>
               <h3>
-                Dhaka College, Dhaka{" "}
+                <strong>Dhaka College, Dhaka</strong>{" "}
                 <span className={styles.educationDivider}>|</span> BBA —
                 Accounting
               </h3>
@@ -164,7 +164,7 @@ export default function CVPage() {
             </div>
             <div className={styles.copy}>
               <h3>
-                Bandarban Cantonment Public School &amp; College{" "}
+                <strong>Bandarban Cantonment Public School &amp; College</strong>{" "}
                 <span className={styles.educationDivider}>|</span> H.S.C —
                 Business Studies
               </h3>
