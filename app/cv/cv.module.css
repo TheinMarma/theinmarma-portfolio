@@ -1,5 +1,5 @@
 .canvas {
-  background: #fff;
+  background: var(--background);
   min-height: 100vh;
   padding: 64px 24px;
   color: #222;
@@ -11,7 +11,7 @@
   width: min(100%, 1000px);
   margin: 0 auto;
   padding: 0 40px;
-  background: #fff;
+  background: var(--background);
 }
 .identity {
   display: grid;
@@ -198,6 +198,7 @@
   }
   .sheet {
     width: 100%;
+    background: white;
     padding: 5mm 0;
     margin: 0;
     box-shadow: none;
