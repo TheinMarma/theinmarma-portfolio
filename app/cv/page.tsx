@@ -57,7 +57,7 @@ export default function CVPage() {
         <section className={styles.row} aria-labelledby="cv-about">
           <h2 id="cv-about">About me</h2>
           <address className={styles.contact}>
-            <span>Bangladesh</span>
+            <span>Dhaka, Bangladesh</span>
             <span>Working worldwide</span>
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
             <a href={`mailto:${contact.alternateEmail}`}>

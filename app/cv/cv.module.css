@@ -26,6 +26,7 @@
   font-weight: 400;
 }
 .portrait {
+  justify-self: end;
   width: 64px;
   height: 64px;
   object-fit: cover;
@@ -73,6 +74,9 @@
 .contact {
   font-size: 13px;
   line-height: 1.65;
+}
+.detail h3 {
+  font-weight: 600;
 }
 .date {
   color: #666;
