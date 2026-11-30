@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import portrait from "@/app/TheinMarma Profile.png";
 import type { Metadata } from "next";
 import {
@@ -41,6 +42,12 @@ export default function CVPage() {
     <main className={styles.canvas} aria-label="Thein Marma curriculum vitae">
       <article className={styles.sheet} aria-label="Curriculum vitae">
         <div className={styles.identity}>
+          <div className={styles.identityActions}>
+          <Link href="/" className={styles.backLink} aria-label="Back to home" title="Back to home">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m6 15 6-6 6 6" stroke="currentColor" strokeWidth="2.5" />
+            </svg>
+          </Link>
           <Image
             src={portrait}
             alt="Thein Marma"
@@ -49,6 +56,7 @@ export default function CVPage() {
             sizes="64px"
             className={styles.portrait}
           />
+          </div>
           <div>
             <h1 className={styles.name}>Thein Marma</h1>
             <p>WordPress Developer &amp; SaaS Builder</p>

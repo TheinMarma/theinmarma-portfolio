@@ -25,6 +25,26 @@
   font-size: 1.25rem;
   font-weight: 400;
 }
+.identityActions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 16px;
+}
+.canvas .backLink {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  background: #142a35;
+  color: white;
+  text-decoration: none;
+}
+.canvas .backLink:hover {
+  background: #294653;
+  color: white;
+}
 .portrait {
   justify-self: end;
   width: 64px;
@@ -149,9 +169,16 @@
     padding: 38px 24px;
   }
   .identity {
-    grid-template-columns: 64px minmax(0, 1fr);
+    grid-template-columns: 112px minmax(0, 1fr);
     gap: 16px;
     margin-bottom: 48px;
+  }
+  .identityActions {
+    gap: 8px;
+  }
+  .identityActions .portrait {
+    width: 60px;
+    height: 60px;
   }
   .name {
     font-size: 1.25rem;
@@ -186,6 +213,9 @@
   }
 }
 @media print {
+  .canvas .backLink {
+    display: none;
+  }
   @page {
     size: A4;
     margin: 12mm;

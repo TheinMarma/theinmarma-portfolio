@@ -25,13 +25,14 @@ export function Navigation() {
           { name: "About", id: "about" },
           { name: "Products", id: "products" },
           { name: "Work", id: "work" },
-          { name: "Contact", id: "contact" },
         ].map((item) => (
           <a key={item.id} href={`/#${item.id}`}>
             {item.name}
             {item.id === "contact" && <span aria-hidden="true"> ↗</span>}
           </a>
         ))}
+        <Link href="/cv/">CV</Link>
+        <a href="/#contact">Contact <span aria-hidden="true"> ↗</span></a>
       </div>
     </nav>
   );
