@@ -35,8 +35,17 @@
   display: grid;
   gap: 24px;
 }
-.education p + p {
-  margin-top: 4px;
+.education h3 {
+  font-weight: 400;
+}
+.education h3 + p {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #777;
+}
+.educationDivider {
+  margin: 0 5px;
+  color: #999;
 }
 .row {
   display: grid;

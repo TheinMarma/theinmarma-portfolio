@@ -155,13 +155,19 @@ export default function CVPage() {
           <h2 id="cv-education">Education</h2>
           <div className={styles.education}>
             <div className={styles.copy}>
-              <h3>BBA — Accounting</h3>
-              <p>Dhaka College, Dhaka</p>
+              <h3>
+                Dhaka College, Dhaka{" "}
+                <span className={styles.educationDivider}>|</span> BBA —
+                Accounting
+              </h3>
               <p>2020 – 2025 · CGPA 2.81</p>
             </div>
             <div className={styles.copy}>
-              <h3>H.S.C — Business Studies</h3>
-              <p>Bandarban Cantonment Public School &amp; College</p>
+              <h3>
+                Bandarban Cantonment Public School &amp; College{" "}
+                <span className={styles.educationDivider}>|</span> H.S.C —
+                Business Studies
+              </h3>
               <p>2017 – 2019 · GPA 3.92</p>
             </div>
           </div>
