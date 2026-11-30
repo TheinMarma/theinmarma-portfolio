@@ -175,10 +175,13 @@ export default function CVPage() {
         <section className={styles.wideRow} aria-labelledby="cv-skills">
           <h2 id="cv-skills">Skills</h2>
           <div className={styles.skills}>
-            {technologies.map((group) => (
+            {[...technologies, {
+              category: "SEO & Analytics",
+              items: "On-page SEO, Off-page SEO, Technical SEO, Google Search Console, Google Analytics, Google Tag Manager",
+            }].map((group) => (
               <div key={group.category}>
                 <h3>{group.category}</h3>
-                <p>{group.items.split(", ").join(" · ")}</p>
+                <p>{group.items.split(", ").join(" | ")}</p>
               </div>
             ))}
           </div>
