@@ -25,20 +25,18 @@
   font-size: 20px;
   font-weight: 400;
 }
-.monogram {
-  display: flex;
-  gap: 5px;
-  padding-top: 3px;
+.portrait {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 50%;
 }
-.monogram span {
+.education {
   display: grid;
-  place-items: center;
-  width: 34px;
-  height: 34px;
-  color: white;
-  background: #132b36;
-  font-size: 23px;
-  line-height: 1;
+  gap: 24px;
+}
+.education p + p {
+  margin-top: 4px;
 }
 .row {
   display: grid;

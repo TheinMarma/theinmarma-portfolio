@@ -1,3 +1,5 @@
+import Image from "next/image";
+import portrait from "@/app/TheinMarma Profile.png";
 import type { Metadata } from "next";
 import {
   contact,
@@ -39,10 +41,14 @@ export default function CVPage() {
     <main className={styles.canvas} aria-label="Thein Marma curriculum vitae">
       <article className={styles.sheet} aria-label="Curriculum vitae">
         <div className={styles.identity}>
-          <div className={styles.monogram} aria-hidden="true">
-            <span>t</span>
-            <span>m</span>
-          </div>
+          <Image
+            src={portrait}
+            alt="Thein Marma"
+            width={64}
+            height={64}
+            sizes="64px"
+            className={styles.portrait}
+          />
           <div>
             <h1 className={styles.name}>Thein Marma</h1>
             <p>WordPress Developer &amp; SaaS Builder</p>
@@ -144,6 +150,21 @@ export default function CVPage() {
               </div>
             </div>
           ))}
+        </section>
+        <section className={styles.wideRow} aria-labelledby="cv-education">
+          <h2 id="cv-education">Education</h2>
+          <div className={styles.education}>
+            <div className={styles.copy}>
+              <h3>BBA — Accounting</h3>
+              <p>Dhaka College, Dhaka</p>
+              <p>2020 – 2025 · CGPA 2.81</p>
+            </div>
+            <div className={styles.copy}>
+              <h3>H.S.C — Business Studies</h3>
+              <p>Bandarban Cantonment Public School &amp; College</p>
+              <p>2017 – 2019 · GPA 3.92</p>
+            </div>
+          </div>
         </section>
         <section className={styles.wideRow} aria-labelledby="cv-skills">
           <h2 id="cv-skills">Skills</h2>
