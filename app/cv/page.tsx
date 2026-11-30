@@ -178,6 +178,9 @@ export default function CVPage() {
             {[...technologies, {
               category: "SEO & Analytics",
               items: "On-page SEO, Off-page SEO, Technical SEO, Google Search Console, Google Analytics, Google Tag Manager",
+            }, {
+              category: "Email Marketing",
+              items: "Email Newsletters, Transactional Emails, Email Automation",
             }].map((group) => (
               <div key={group.category}>
                 <h3>{group.category}</h3>
