@@ -37,7 +37,7 @@
   flex-shrink: 0;
   width: 64px;
   height: 64px;
-  border-radius: 14px;
+  border-radius: 50%;
   background: #142a35;
   color: white;
   text-decoration: none;
