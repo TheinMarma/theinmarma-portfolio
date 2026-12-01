@@ -1,0 +1,20 @@
+"use client";
+
+import styles from "./cv.module.css";
+
+export function PrintButton() {
+  return (
+    <button
+      type="button"
+      className={styles.printButton}
+      onClick={() => window.print()}
+      aria-label="Print CV or save as PDF"
+      title="Print CV / Save as PDF"
+    >
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M7 8V3h10v5M7 17H4a1 1 0 0 1-1-1v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6a1 1 0 0 1-1 1h-3" />
+        <path d="M7 14h10v7H7zM17 11h1" />
+      </svg>
+    </button>
+  );
+}

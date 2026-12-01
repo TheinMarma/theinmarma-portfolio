@@ -13,6 +13,7 @@ import {
 } from "@/data/portfolio";
 import { DynamicYear } from "@/components/dynamic-year";
 import styles from "./cv.module.css";
+import { PrintButton } from "./print-button";
 
 export const metadata: Metadata = {
   title: "CV",
@@ -217,6 +218,7 @@ export default function CVPage() {
           </div>
         </section>
       </article>
+      <PrintButton />
     </main>
   );
 }
