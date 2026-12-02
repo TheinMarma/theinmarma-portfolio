@@ -16,7 +16,7 @@ import styles from "./cv.module.css";
 import { PrintButton } from "./print-button";
 
 export const metadata: Metadata = {
-  title: "CV",
+  title: { absolute: "Thein Marma CV | WordPress Developer & SaaS Builder" },
   description:
     "Thein Marma’s curriculum vitae: WordPress development experience, SaaS products, selected client projects, and technical skills.",
 };
