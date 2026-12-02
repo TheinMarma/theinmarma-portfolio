@@ -60,7 +60,7 @@ export default function CVPage() {
           </div>
           <div>
             <h1 className={styles.name}>Thein Marma</h1>
-            <p>WordPress Developer &amp; SaaS Builder</p>
+            <p>WordPress Developer | SaaS Builder | Building Whatisdue &amp; aaine</p>
           </div>
         </div>
         <section className={styles.row} aria-labelledby="cv-about">
