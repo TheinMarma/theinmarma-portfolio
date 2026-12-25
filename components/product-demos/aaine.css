@@ -1,0 +1,108 @@
+/* aaine's own look: navy, cream and a little gold, from aaine.com. */
+.an .ss-stage {
+  --gutter: 24px;
+  --ss-accent: #0f2a47;
+  --ss-text-strong: #0a1e33;
+  --ss-text: #6b6860;
+  --ss-radius-window: 10px;
+  --ss-shadow-hero: 0 0 0 1px rgba(10, 30, 51, 0.08), 0 2px 6px -2px rgba(10, 30, 51, 0.06), 0 18px 36px -18px rgba(10, 30, 51, 0.22);
+  overflow: hidden;
+}
+
+.an .ss-stage[data-layout="compact"] {
+  --gutter: 16px;
+}
+
+/* Pinned top-left, running off the right and the bottom */
+.an-window {
+  position: absolute;
+  top: var(--gutter);
+  left: var(--gutter);
+  width: 560px;
+  height: 400px;
+  box-shadow: var(--ss-shadow-hero);
+}
+
+.an-window .ss-window__side {
+  background: #f7f5f0;
+}
+
+.an-nav {
+  display: grid;
+  gap: 2px;
+  padding: 6px 8px;
+}
+
+.an-nav__item {
+  display: flex;
+  align-items: center;
+  height: 28px;
+  padding: 0 10px;
+  border-radius: 6px;
+  color: var(--ss-text);
+  font-size: 12px;
+}
+
+.an-nav__item[data-on] {
+  background: var(--ss-accent);
+  color: #f5f1e7;
+  font-weight: 500;
+}
+
+.an-nav__bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 2px;
+  background: #dcd8cd;
+}
+
+.an-nav__item[data-on] .an-nav__bar {
+  background: #f5f1e7;
+}
+
+.an-count {
+  color: var(--ss-text);
+  font-size: 13px;
+}
+
+.an-list {
+  padding: 6px 8px;
+}
+
+/* The status column sits well inside the crop; past it the row just runs on */
+.an-lead {
+  position: relative;
+  display: grid;
+  grid-template-columns: 176px 80px 1fr;
+  align-items: center;
+  border-radius: 8px;
+}
+
+.an .ss-stage[data-layout="compact"] .an-lead {
+  grid-template-columns: 160px 76px 1fr;
+}
+
+.an-lead::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: #faf4e4;
+  opacity: 0;
+  transition: opacity 0.9s ease;
+}
+
+.an-lead[data-fresh]::before {
+  opacity: 1;
+  transition-duration: 0.2s;
+}
+
+.an-status {
+  position: relative;
+  justify-self: start;
+}
+
+.an-status[data-new] {
+  background: #f1e2bd;
+  color: #6d5012;
+}

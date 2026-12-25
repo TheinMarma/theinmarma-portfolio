@@ -1,9 +1,11 @@
+import type { Metadata } from "next";
+import Link from "next/link";
 import { DynamicYear } from "@/components/dynamic-year";
 import { Profile } from "@/components/profile";
 import { ContentCard } from "@/components/content-card";
 import { SectionHeading } from "@/components/section-heading";
 import { SocialLinks } from "@/components/social-links";
-import { Analytics } from "@vercel/analytics/next"
+import { StructuredData } from "@/components/structured-data";
 import {
   experienceStartYear,
   about,
@@ -13,10 +15,17 @@ import {
   technologies,
   contact,
 } from "@/data/portfolio";
+import { openGraphDefaults } from "@/data/seo";
+
+export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: { ...openGraphDefaults, url: "/" },
+};
 
 export default function HomePage() {
   return (
     <>
+      <StructuredData />
       <Profile />
       <section
         id="about"
@@ -113,7 +122,8 @@ export default function HomePage() {
         />
         <div className="section-body">
           <p className="section-intro">
-            A look at my professional experience in web development.
+            A look at my professional experience in web development. More detail
+            is in <Link href="/cv/">my WordPress developer CV</Link>.
           </p>
           <div className="experience-list">
             {experience.map((item) => (
@@ -200,4 +210,3 @@ export default function HomePage() {
   );
 }
 
-<Analytics/>

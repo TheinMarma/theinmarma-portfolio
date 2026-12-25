@@ -1,4 +1,7 @@
+import type { ReactNode } from "react";
 import Image from "next/image";
+import { AaineDemo } from "./product-demos/aaine";
+import { WhatisdueDemo } from "./product-demos/whatisdue";
 
 export type PortfolioItem = {
   title: string;
@@ -8,6 +11,20 @@ export type PortfolioItem = {
   href?: string;
 };
 
+// A short product animation for the top of the card, by product title. Each is
+// a picture of the product, so it is announced as one image, not as controls.
+const demos: Record<string, { label: string; Demo: () => ReactNode }> = {
+  Whatisdue: {
+    label:
+      "Whatisdue: recording a payment on a project lowers the balance remaining from $3,000 to $1,500.",
+    Demo: WhatisdueDemo,
+  },
+  aaine: {
+    label: "aaine: a new client inquiry arrives at the top of a lawyer's leads inbox.",
+    Demo: AaineDemo,
+  },
+};
+
 export function ContentCard({
   item,
   index,
@@ -15,8 +32,23 @@ export function ContentCard({
   item: PortfolioItem;
   index: number;
 }) {
+  const demo = demos[item.title];
+
   return (
     <article className="product-card">
+      {demo && (
+        // Sample data, so keep it out of search result snippets.
+        <div
+          className="product-demo"
+          role="img"
+          aria-label={demo.label}
+          data-nosnippet=""
+        >
+          <div aria-hidden="true">
+            <demo.Demo />
+          </div>
+        </div>
+      )}
       <div className="product-card-top">
         <Image
           src={item.icon}

@@ -10,9 +10,11 @@ export function Profile() {
           <span className="status-dot" /> Independent developer · Bangladesh
         </p>
         <h1 id="profile-heading">
-          Thein Marma<span className="name-period">.</span>
+          <span className="hero-name">
+            Thein Marma<span className="name-period">.</span>
+          </span>{" "}
+          <span className="hero-role">{profile.role}</span>
         </h1>
-        <p className="hero-role">{profile.role}</p>
       </div>
       <div className="hero-copy">
         {profile.introduction.map((text) => (

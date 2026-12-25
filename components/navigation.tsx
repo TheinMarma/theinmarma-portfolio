@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import portrait from "@/app/TheinMarma Profile.png";
+import portrait from "@/app/portrait.webp";
 
 export function Navigation() {
   return (
@@ -8,10 +8,11 @@ export function Navigation() {
       <Link href="/" className="wordmark" aria-label="Thein Marma home">
         <Image
           src={portrait}
-          alt=""
+          alt="Thein Marma"
           width={44}
           height={44}
           sizes="44px"
+          loading="eager"
           className="brand-avatar"
         />
         <span className="wordmark-caption">

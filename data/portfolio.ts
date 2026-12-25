@@ -1,3 +1,6 @@
+// The one public address: canonical links, sitemap and social previews use it.
+export const siteUrl = "https://theinmarma.com";
+
 // Year-based estimate, matching the original 4+ years in 2026.
 export const experienceStartYear = 2022;
 

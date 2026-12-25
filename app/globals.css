@@ -1,3 +1,5 @@
+/* The product demos' kit styles sit above Tailwind's reset, below utilities. */
+@layer theme, base, stageshow, components, utilities;
 @import "tailwindcss";
 @source "../data";
 
@@ -110,11 +112,19 @@ section[id] {
   background: var(--accent);
 }
 .hero h1 {
+  margin: 22px 0 0;
+  font-weight: 400;
+}
+.hero-name,
+.hero-role {
+  display: block;
+}
+.hero-name {
   font-size: clamp(48px, 6.4vw, 80px);
   line-height: 1.06;
   letter-spacing: -0.065em;
   font-weight: 500;
-  margin: 22px 0 16px;
+  margin-bottom: 16px;
 }
 .name-period {
   color: var(--accent);
@@ -217,6 +227,11 @@ section[id] {
   letter-spacing: -0.015em;
   margin: 0 0 26px;
 }
+.section-intro a {
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: 4px;
+}
 .about-copy {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -250,14 +265,20 @@ section[id] {
   gap: 18px;
 }
 .product-card {
+  --card-pad: 27px;
   display: flex;
   flex-direction: column;
-  padding: 27px;
+  padding: var(--card-pad);
   border: 1px solid var(--line);
   background: #f0f1eb;
 }
 .product-card:nth-child(2) {
   background: #f2efea;
+}
+.product-demo {
+  margin: calc(-1 * var(--card-pad)) calc(-1 * var(--card-pad)) var(--card-pad);
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
 }
 .product-card-top {
   display: flex;
@@ -473,6 +494,19 @@ section[id] {
   font-size: 10px;
   font-family: var(--font-mono);
 }
+.not-found {
+  padding: 96px 0 128px;
+}
+.not-found h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  font-weight: 500;
+  margin: 16px 0 14px;
+}
+.not-found .hero-actions {
+  margin-top: 28px;
+}
 .skip-link {
   position: fixed;
   top: 12px;
@@ -499,7 +533,7 @@ section[id] {
     gap: 0 36px;
     padding-top: 58px;
   }
-  .hero h1 {
+  .hero-name {
     font-size: 60px;
   }
   .hero-role {
@@ -510,7 +544,13 @@ section[id] {
     gap: 26px;
   }
   .product-card {
-    padding: 20px;
+    --card-pad: 20px;
+  }
+}
+/* Two demos side by side get too small to read below this. */
+@media (max-width: 860px) {
+  .product-grid {
+    grid-template-columns: 1fr;
   }
 }
 @media (max-width: 760px) {
@@ -527,7 +567,7 @@ section[id] {
   .hero {
     gap: 0 22px;
   }
-  .hero h1 {
+  .hero-name {
     font-size: 46px;
   }
   .hero-role {
@@ -578,8 +618,10 @@ section[id] {
     max-width: 180px;
   }
   .hero h1 {
-    font-size: clamp(32px, 8.5vw, 44px);
     margin-top: 17px;
+  }
+  .hero-name {
+    font-size: clamp(32px, 8.5vw, 44px);
     margin-bottom: 12px;
   }
   .hero-role {
@@ -613,7 +655,7 @@ section[id] {
     gap: 18px;
   }
   .product-card {
-    padding: 24px;
+    --card-pad: 24px;
   }
   .product-card-top {
     margin-bottom: 23px;

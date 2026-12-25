@@ -1,7 +1,8 @@
 import localFont from "next/font/local";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { Analytics } from "@vercel/analytics/next";
+import { profile, siteUrl } from "@/data/portfolio";
+import { openGraphDefaults } from "@/data/seo";
 import "./globals.css";
 
 const plexSans = localFont({
@@ -34,13 +35,18 @@ const plexMono = localFont({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
   title: {
     default: "Thein Marma — WordPress Developer & SaaS Builder",
     template: "%s · Thein Marma",
   },
   description:
     "WordPress developer and SaaS builder based in Bangladesh. Building websites for clients worldwide since 2022. Currently building Whatisdue and aaine.",
-  robots: { index: true, follow: true },
+  authors: [{ name: profile.name, url: siteUrl }],
+  openGraph: openGraphDefaults,
+  twitter: { card: "summary_large_image", creator: "@TheinMarma" },
+  // Pages are indexable by default; this lets Google show large previews.
+  robots: { "max-image-preview": "large" },
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -51,7 +57,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     >
       <body className="min-h-full">
         {children}
-        <Analytics />
       </body>
     </html>
   );

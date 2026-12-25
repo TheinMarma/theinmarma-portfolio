@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import portrait from "@/app/TheinMarma Profile.png";
+import portrait from "@/app/portrait.webp";
 import type { Metadata } from "next";
 import {
   contact,
@@ -11,6 +11,7 @@ import {
   socialLinks,
   experienceStartYear,
 } from "@/data/portfolio";
+import { openGraphDefaults } from "@/data/seo";
 import { DynamicYear } from "@/components/dynamic-year";
 import styles from "./cv.module.css";
 import { PrintButton } from "./print-button";
@@ -19,6 +20,14 @@ export const metadata: Metadata = {
   title: { absolute: "Thein Marma CV | WordPress Developer & SaaS Builder" },
   description:
     "Thein Marma’s curriculum vitae: WordPress development experience, SaaS products, selected client projects, and technical skills.",
+  alternates: { canonical: "/cv/" },
+  openGraph: {
+    ...openGraphDefaults,
+    type: "profile",
+    url: "/cv/",
+    firstName: "Thein",
+    lastName: "Marma",
+  },
 };
 
 const responsibilities = [
@@ -55,6 +64,7 @@ export default function CVPage() {
             width={64}
             height={64}
             sizes="64px"
+            loading="eager"
             className={styles.portrait}
           />
           </div>
